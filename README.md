@@ -73,3 +73,33 @@ Open source is built by people like you! We welcome all pull requests, bug fixes
 
 This project is licensed under the [GNU Affero General Public License v3.0 (AGPLv3)](LICENSE).
 This copyleft license ensures that anyone who modifies and uses this software (even over a network as a service) must also open-source their changes under the same license.
+
+<!-- openbot-details -->
+## Detailed overview
+
+- **Main language:** Rust
+- **Key dependencies:** @dnd-kit/core, @dnd-kit/sortable, @dnd-kit/utilities, @tanstack/react-query, @tauri-apps/api, react, react-dom, react-router-dom, zustand
+- **Last updated:** 2026-07-18
+- **License:** Other
+
+### Project structure
+
+- `.agents/`
+- `.gitignore`
+- `LICENSE`
+- `Screenshots/`
+- `index.html`
+- `package.json`
+- `pnpm-lock.yaml`
+- `public/`
+- `src-tauri/`
+- `src/`
+- `tsconfig.json`
+- `vite.config.ts`
+
+### Getting started
+
+```bash
+npm install
+npm run dev
+```
